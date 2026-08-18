@@ -65,6 +65,10 @@ from patterns.p2_chain.pattern import INFO as CHAIN_INFO, run as chain_run
 
 register(CHAIN_INFO, chain_run)
 
+from patterns.p3_supervisor.pattern import INFO as SUP_INFO, run as sup_run
+
+register(SUP_INFO, sup_run)
+
 # ---------------------------------------------------------------------------
 
 
