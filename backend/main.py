@@ -73,6 +73,10 @@ from patterns.p4_handoff.pattern import INFO as HANDOFF_INFO, run as handoff_run
 
 register(HANDOFF_INFO, handoff_run)
 
+from patterns.p5_tot.pattern import INFO as TOT_INFO, run as tot_run
+
+register(TOT_INFO, tot_run)
+
 # ---------------------------------------------------------------------------
 
 

@@ -17,3 +17,5 @@
 .tab.active { background: #1971c2; color: #fff; border-color: #1971c2; }
 .artifact { padding: 16px; white-space: pre-wrap; font-family: ui-monospace, monospace; font-size: 13px; margin: 0; }
 .evt-handoff { border-color: #9c36b5; background: #f8f0fc; }
+.evt-branch_scored { border-color: #f08c00; background: #fff9db; }
+.evt-replan { border-color: #e03131; background: #fff0f0; font-weight: 600; }
