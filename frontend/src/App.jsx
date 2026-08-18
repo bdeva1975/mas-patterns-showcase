@@ -9,6 +9,7 @@ export default function App() {
   const [input, setInput] = useState("hello agents");
   const [events, setEvents] = useState([]);
   const [running, setRunning] = useState(false);
+  const [provider, setProvider] = useState("");
   const sourceRef = useRef(null);
 
   useEffect(() => {
@@ -29,7 +30,7 @@ export default function App() {
     const res = await fetch(`${API}/api/patterns/${selected}/run`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ input_text: input }),
+      body: JSON.stringify({ input_text: input, provider: provider || null }),
     });
     const { stream_url } = await res.json();
     const source = new EventSource(`${API}${stream_url}`);
@@ -56,6 +57,11 @@ export default function App() {
           {patterns.map((p) => (
             <option key={p.id} value={p.id}>{p.name}</option>
           ))}
+        </select>
+        <select value={provider} onChange={(e) => setProvider(e.target.value)}>
+          <option value="">provider: default</option>
+          <option value="openai">OpenAI</option>
+          <option value="anthropic">Anthropic</option>
         </select>
         <input value={input} onChange={(e) => setInput(e.target.value)} placeholder="Task for the agents..." />
         <button onClick={startRun} disabled={running || !selected}>
