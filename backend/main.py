@@ -61,6 +61,10 @@ from patterns.p1_sequential.pattern import INFO as SEQ_INFO, run as seq_run
 
 register(SEQ_INFO, seq_run)
 
+from patterns.p2_chain.pattern import INFO as CHAIN_INFO, run as chain_run
+
+register(CHAIN_INFO, chain_run)
+
 # ---------------------------------------------------------------------------
 
 
