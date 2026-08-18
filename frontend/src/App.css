@@ -1,0 +1,12 @@
+.app { max-width: 860px; margin: 2rem auto; font-family: system-ui, sans-serif; }
+.controls { display: flex; gap: 8px; margin: 16px 0; }
+.controls input { flex: 1; padding: 8px; }
+.controls select, .controls button { padding: 8px 14px; }
+.timeline { list-style: none; padding: 0; }
+.evt { display: flex; gap: 12px; padding: 8px 12px; border-left: 3px solid #ccc; margin: 4px 0; background: #fafafa; }
+.evt .agent { font-weight: 600; min-width: 110px; }
+.evt .type { color: #666; min-width: 140px; }
+.evt-agent_started { border-color: #2b8a3e; }
+.evt-agent_finished { border-color: #1971c2; }
+.evt-llm_call { border-color: #e8590c; }
+.evt-run_error { border-color: #c92a2a; background: #fff5f5; }
