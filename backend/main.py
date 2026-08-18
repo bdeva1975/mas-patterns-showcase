@@ -77,6 +77,10 @@ from patterns.p5_tot.pattern import INFO as TOT_INFO, run as tot_run
 
 register(TOT_INFO, tot_run)
 
+from patterns.p6_consensus.pattern import INFO as CONS_INFO, run as cons_run
+
+register(CONS_INFO, cons_run)
+
 # ---------------------------------------------------------------------------
 
 

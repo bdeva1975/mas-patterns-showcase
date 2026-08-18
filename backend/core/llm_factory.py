@@ -23,7 +23,7 @@ Provider = Literal["openai", "anthropic"]
 
 DEFAULT_MODELS: dict[Provider, str] = {
     "openai": os.getenv("OPENAI_DEFAULT_MODEL", "gpt-4o-mini"),
-    "anthropic": os.getenv("ANTHROPIC_DEFAULT_MODEL", "claude-3-5-haiku-latest"),
+    "anthropic": os.getenv("ANTHROPIC_DEFAULT_MODEL", "claude-haiku-4-5"),
 }
 
 
