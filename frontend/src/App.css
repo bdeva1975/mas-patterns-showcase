@@ -10,3 +10,9 @@
 .evt-agent_finished { border-color: #1971c2; }
 .evt-llm_call { border-color: #e8590c; }
 .evt-run_error { border-color: #c92a2a; background: #fff5f5; }
+
+.result { margin-top: 20px; border: 1px solid #ddd; border-radius: 6px; }
+.stage-tabs { display: flex; gap: 4px; padding: 8px; border-bottom: 1px solid #eee; }
+.tab { padding: 5px 12px; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; }
+.tab.active { background: #1971c2; color: #fff; border-color: #1971c2; }
+.artifact { padding: 16px; white-space: pre-wrap; font-family: ui-monospace, monospace; font-size: 13px; margin: 0; }

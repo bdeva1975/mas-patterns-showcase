@@ -62,7 +62,8 @@ export default function App() {
           {running ? "Running..." : "Run"}
         </button>
       </div>
-      <AgentTimeline events={events} />
+            <AgentTimeline events={events} />
+            <ResultPanel events={events} />
     </div>
   );
 }
@@ -79,5 +80,42 @@ function AgentTimeline({ events }) {
         </li>
       ))}
     </ol>
+  );
+}
+
+function ResultPanel({ events }) {
+  const [selectedStage, setSelectedStage] = useState(null);
+  const finished = events.filter(
+    (e) => e.event_type === "agent_finished" && e.payload?.output
+  );
+  const runEnd = events.find((e) => e.event_type === "run_finished");
+  if (!finished.length && !runEnd) return null;
+
+  const shown =
+    selectedStage !== null
+      ? finished.find((e) => e.agent === selectedStage)?.payload.output
+      : runEnd?.payload?.result ?? finished.at(-1)?.payload.output;
+
+  return (
+    <div className="result">
+      <div className="stage-tabs">
+        {finished.map((e) => (
+          <button
+            key={e.agent}
+            className={selectedStage === e.agent ? "tab active" : "tab"}
+            onClick={() => setSelectedStage(e.agent)}
+          >
+            {e.agent}
+          </button>
+        ))}
+        <button
+          className={selectedStage === null ? "tab active" : "tab"}
+          onClick={() => setSelectedStage(null)}
+        >
+          final
+        </button>
+      </div>
+      <pre className="artifact">{shown}</pre>
+    </div>
   );
 }
