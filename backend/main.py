@@ -69,6 +69,10 @@ from patterns.p3_supervisor.pattern import INFO as SUP_INFO, run as sup_run
 
 register(SUP_INFO, sup_run)
 
+from patterns.p4_handoff.pattern import INFO as HANDOFF_INFO, run as handoff_run
+
+register(HANDOFF_INFO, handoff_run)
+
 # ---------------------------------------------------------------------------
 
 

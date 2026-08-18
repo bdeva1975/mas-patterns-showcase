@@ -16,3 +16,4 @@
 .tab { padding: 5px 12px; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; }
 .tab.active { background: #1971c2; color: #fff; border-color: #1971c2; }
 .artifact { padding: 16px; white-space: pre-wrap; font-family: ui-monospace, monospace; font-size: 13px; margin: 0; }
+.evt-handoff { border-color: #9c36b5; background: #f8f0fc; }
