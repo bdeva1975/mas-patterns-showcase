@@ -85,6 +85,10 @@ from patterns.p7_magentic.pattern import INFO as MAG_INFO, run as mag_run
 
 register(MAG_INFO, mag_run)
 
+from patterns.p8_hierarchical.pattern import INFO as HIER_INFO, run as hier_run
+
+register(HIER_INFO, hier_run)
+
 # ---------------------------------------------------------------------------
 
 
