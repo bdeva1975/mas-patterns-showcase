@@ -81,6 +81,10 @@ from patterns.p6_consensus.pattern import INFO as CONS_INFO, run as cons_run
 
 register(CONS_INFO, cons_run)
 
+from patterns.p7_magentic.pattern import INFO as MAG_INFO, run as mag_run
+
+register(MAG_INFO, mag_run)
+
 # ---------------------------------------------------------------------------
 
 
