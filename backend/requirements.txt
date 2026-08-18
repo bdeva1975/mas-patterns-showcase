@@ -1,0 +1,14 @@
+# --- Core framework ---
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sse-starlette>=2.1
+python-dotenv>=1.0
+pydantic>=2.8
+
+# --- LangChain / LangGraph stack ---
+langchain>=0.3,<0.4
+langchain-core>=0.3,<0.4
+langgraph>=0.4,<0.5
+langchain-openai>=0.2
+langchain-anthropic>=0.2
+truststore>=0.9
